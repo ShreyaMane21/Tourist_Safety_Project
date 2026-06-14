@@ -1,0 +1,9 @@
+{
+  "ignore": [
+    "data/*",
+    "ledger.json",
+    "node_modules",
+    "*.test.js"
+  ],
+  "watch": ["routes", "models", "middleware", "utils", "index.js"]
+}
